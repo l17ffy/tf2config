@@ -1,5 +1,6 @@
 # tf2config
 
+Launch Options
 ```
-steam -applaunch 440
+ -novid -nojoy -nosteamcontroller -particles 1 +map itemtest  -precachefontchars   +exec configgg.cfg  +exec preloader.cfg 
 ```
